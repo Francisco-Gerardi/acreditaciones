@@ -1,0 +1,106 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --app-bg: #f4f6f8;
+}
+
+body {
+    background: var(--app-bg);
+}
+
+.auth-page {
+    align-items: center;
+    background: #eef2f6;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 24px;
+}
+
+.auth-card {
+    background: #ffffff;
+    border: 1px solid #dfe5ec;
+    border-radius: 8px;
+    box-shadow: 0 18px 45px rgba(20, 33, 61, .08);
+    max-width: 420px;
+    padding: 32px;
+    width: 100%;
+}
+
+.auth-brand {
+    align-items: center;
+    color: #1f2937;
+    display: flex;
+    gap: 12px;
+    margin-bottom: 28px;
+    text-decoration: none;
+}
+
+.auth-brand:hover {
+    color: #1f2937;
+}
+
+.auth-brand small {
+    color: #6b7280;
+    display: block;
+    font-size: .85rem;
+    margin-top: 2px;
+}
+
+.auth-brand-mark {
+    align-items: center;
+    background: #0d6efd;
+    border-radius: 8px;
+    color: #ffffff;
+    display: inline-flex;
+    font-weight: 700;
+    height: 42px;
+    justify-content: center;
+    width: 42px;
+}
+
+.auth-card .form-label,
+.auth-card .form-check-label {
+    color: #374151;
+    font-weight: 500;
+}
+
+.auth-card .form-control {
+    background: #ffffff;
+    border-color: #cfd6df;
+    color: #111827;
+}
+
+.auth-card .form-control:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .15);
+}
+
+.app-shell {
+    min-height: 100vh;
+    background: var(--app-bg);
+}
+
+.metric-card {
+    border: 1px solid #e6e9ee;
+    border-radius: 8px;
+}
+
+.table-operativa th {
+    color: #596273;
+    font-size: .78rem;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.status-dot {
+    display: inline-block;
+    width: .55rem;
+    height: .55rem;
+    border-radius: 999px;
+    margin-right: .35rem;
+}
